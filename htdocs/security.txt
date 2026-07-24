@@ -1,0 +1,5 @@
+# Security policies of this Dolibarr ERP CRM fork
+Contact: mailto:esayasdestamain@gmail.com
+Preferred-Languages: en
+Policy: https://github.com/esa-yas/dolibarr/security/policy
+Expires: Sat, 31 Dec 2050 00:00:00 GMT
